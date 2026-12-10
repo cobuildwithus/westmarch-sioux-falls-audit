@@ -1,0 +1,12 @@
+{
+  "slug": "sioux-falls-audit",
+  "nodeId": "sioux-falls-audit",
+  "title": "Sioux Falls spending audit",
+  "shortLabel": "Sioux Falls audit",
+  "question": "Where does Sioux Falls's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-sioux-falls-audit",
+  "benchmarkToolsSha": null
+}
